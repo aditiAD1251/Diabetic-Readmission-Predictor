@@ -119,9 +119,8 @@ The notebook uses Cloudflare Tunnel to create a temporary public URL for testing
 ```text
 Diabetic-Readmission-Prediction/
 │
-├── Diabetic_Readmission_Logistic_Regression(1).ipynb
+├── Diabetic_Readmission_Logistic_Regression.ipynb
 ├── synthetic_diabetic_readmission.csv
-├── diabetic_readmission_model.pkl
 ├── app.py
 └── README.md
 ```
