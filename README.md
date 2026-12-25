@@ -1,7 +1,6 @@
 # Diabetic Patient 30-Day Readmission Prediction
 
 **Subject:** Data Analytics  
-**Project Domain:** Data Analytics and Machine Learning  
 **Algorithm:** Logistic Regression  
 **Problem Type:** Binary Classification  
 **Deployment:** Streamlit  
