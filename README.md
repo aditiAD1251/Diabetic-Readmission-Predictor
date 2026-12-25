@@ -4,6 +4,7 @@
 **Algorithm:** Logistic Regression  
 **Problem Type:** Binary Classification  
 **Deployment:** Streamlit  
+**Link:** https://diabetic-readmission-predictor-mjpkciwq2oq6vq6ux58s4a.streamlit.app/
 
 ## 1. Project Overview
 
