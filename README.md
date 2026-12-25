@@ -198,7 +198,7 @@ The following is a suggested division of responsibilities for the project team.
 | 1 | Aditi Pawar | AD3270 | Project development, Python coding, Logistic Regression implementation and Streamlit deployment |
 | 2 | Sejal Kadam | AD3205 | Synthetic dataset generation, data understanding, data analysis and preprocessing |
 | 3 | Tanvi Pharade | AD3273 | Model evaluation, performance metrics, result analysis and interpretation |
-| 4 | Gunja N Patle | AD3269 | PowerPoint presentation preparation, project workflow explanation and presentation design |
+| 4 | Gunjan Patle | AD3269 | PowerPoint presentation preparation, project workflow explanation and presentation design |
 | 5 | Minakshi Khamkar | AD3215 | Project report writing, documentation, methodology description and conclusion |
 
 ### Team Collaboration
